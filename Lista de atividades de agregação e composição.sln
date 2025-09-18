@@ -1,0 +1,85 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lista de atividades de agregação e composição", "Lista de atividades de agregação e composição\Lista de atividades de agregação e composição.csproj", "{F070760E-5FC6-4B68-86A0-5ACD10371224}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2– Professor e Disciplina", "– Professor e Disciplina\2– Professor e Disciplina.csproj", "{231F4543-88F9-4535-8A8E-5C517A4D9EB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "– Cliente e Pedido", "– Cliente e Pedido\– Cliente e Pedido.csproj", "{1BDB58BA-2D52-464D-8B64-3D0B3D90E749}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "– Jogador e Time", "– Jogador e Time\– Jogador e Time.csproj", "{3D200766-A71E-456D-98A8-AD4E8B44E9EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "– Médico e Paciente", "– Médico e Paciente\– Médico e Paciente.csproj", "{4A5EC6AB-1822-4D04-9EC7-467707F51DBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "– Empresa e Funcionário", "– Empresa e Funcionário\– Empresa e Funcionário.csproj", "{8FC45C45-0A71-4ED2-B696-F45266317519}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aluno e Curso", "Aluno e Curso\Aluno e Curso.csproj", "{A6903608-F585-4364-9459-3B627F11ABAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercício 7 – Aluno e Curso", "Exercício 7 – Aluno e Curso\Exercício 7 – Aluno e Curso.csproj", "{7BFD9D89-65CD-42AB-94C9-F8FF45C8768C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercício 8 – Motorista e Carro", "Exercício 8 – Motorista e Carro\Exercício 8 – Motorista e Carro.csproj", "{F3967BAD-BC2F-4CB2-84F6-8974EF2B2C33}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercício 9 – Diretor e Filme", "Exercício 9 – Diretor e Filme\Exercício 9 – Diretor e Filme.csproj", "{BFA360E2-4AEA-48E2-AD8B-E9773B5C468E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercício 10 – Cantor e Música", "Exercício 10 – Cantor e Música\Exercício 10 – Cantor e Música.csproj", "{2C9B18EF-281B-4DA3-91C5-B1E516A76F10}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F070760E-5FC6-4B68-86A0-5ACD10371224}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F070760E-5FC6-4B68-86A0-5ACD10371224}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F070760E-5FC6-4B68-86A0-5ACD10371224}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F070760E-5FC6-4B68-86A0-5ACD10371224}.Release|Any CPU.Build.0 = Release|Any CPU
+		{231F4543-88F9-4535-8A8E-5C517A4D9EB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{231F4543-88F9-4535-8A8E-5C517A4D9EB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{231F4543-88F9-4535-8A8E-5C517A4D9EB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{231F4543-88F9-4535-8A8E-5C517A4D9EB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BDB58BA-2D52-464D-8B64-3D0B3D90E749}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BDB58BA-2D52-464D-8B64-3D0B3D90E749}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BDB58BA-2D52-464D-8B64-3D0B3D90E749}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BDB58BA-2D52-464D-8B64-3D0B3D90E749}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D200766-A71E-456D-98A8-AD4E8B44E9EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D200766-A71E-456D-98A8-AD4E8B44E9EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D200766-A71E-456D-98A8-AD4E8B44E9EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D200766-A71E-456D-98A8-AD4E8B44E9EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A5EC6AB-1822-4D04-9EC7-467707F51DBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A5EC6AB-1822-4D04-9EC7-467707F51DBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A5EC6AB-1822-4D04-9EC7-467707F51DBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A5EC6AB-1822-4D04-9EC7-467707F51DBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FC45C45-0A71-4ED2-B696-F45266317519}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FC45C45-0A71-4ED2-B696-F45266317519}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FC45C45-0A71-4ED2-B696-F45266317519}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FC45C45-0A71-4ED2-B696-F45266317519}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6903608-F585-4364-9459-3B627F11ABAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6903608-F585-4364-9459-3B627F11ABAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6903608-F585-4364-9459-3B627F11ABAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6903608-F585-4364-9459-3B627F11ABAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BFD9D89-65CD-42AB-94C9-F8FF45C8768C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BFD9D89-65CD-42AB-94C9-F8FF45C8768C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BFD9D89-65CD-42AB-94C9-F8FF45C8768C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BFD9D89-65CD-42AB-94C9-F8FF45C8768C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3967BAD-BC2F-4CB2-84F6-8974EF2B2C33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3967BAD-BC2F-4CB2-84F6-8974EF2B2C33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3967BAD-BC2F-4CB2-84F6-8974EF2B2C33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3967BAD-BC2F-4CB2-84F6-8974EF2B2C33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFA360E2-4AEA-48E2-AD8B-E9773B5C468E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFA360E2-4AEA-48E2-AD8B-E9773B5C468E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFA360E2-4AEA-48E2-AD8B-E9773B5C468E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFA360E2-4AEA-48E2-AD8B-E9773B5C468E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C9B18EF-281B-4DA3-91C5-B1E516A76F10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C9B18EF-281B-4DA3-91C5-B1E516A76F10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C9B18EF-281B-4DA3-91C5-B1E516A76F10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C9B18EF-281B-4DA3-91C5-B1E516A76F10}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4CB5317E-4A34-4D9B-9F6D-220B7871DC12}
+	EndGlobalSection
+EndGlobal
